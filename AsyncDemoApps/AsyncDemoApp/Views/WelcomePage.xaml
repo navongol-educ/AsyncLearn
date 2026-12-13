@@ -15,8 +15,12 @@
                HorizontalOptions="Center"
                HorizontalTextAlignment="Center" />
 
-        <Button Text="אסינכרויות/סינכרוניות"
+        <Button Text="סינכרויות/סינכרוניות"
                 Command="{Binding NavigateToAsyncDemoCommand}"
+                HeightRequest="50" />
+
+        <Button Text="משימות"
+                Command="{Binding NavigateToTasksCommand}"
                 HeightRequest="50" />
 
     </VerticalStackLayout>

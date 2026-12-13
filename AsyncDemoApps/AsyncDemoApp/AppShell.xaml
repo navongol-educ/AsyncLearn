@@ -20,6 +20,13 @@
             Title="Async Demo"
             ContentTemplate="{DataTemplate views:AsyncDemoPage}"
             Route="AsyncDemoPage" />
-        </FlyoutItem>
+    </FlyoutItem>
+    <FlyoutItem Title="Tasks">
+        <ShellContent
+            Title="Tasks"
+            ContentTemplate="{DataTemplate views:TasksPage}"
+            Route="TasksPage"/>
+    </FlyoutItem>
+
 
 </Shell>
